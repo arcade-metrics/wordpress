@@ -188,7 +188,7 @@ function hint_get_program_speakers() {
 			),
 		),
 		'ibis-ariana-de-moraes'                      => array(
-			'name' => 'Íbis Ariana de Moraes',
+			'name' => 'Íbis Ariana Pena de Moraes',
 			'bio'  => array(
 				'pt' => array(
 					'Fisioterapeuta pela Universidade Presbiteriana Mackenzie (2010), mestre (2017) e doutora (2022) em Ciências pela Universidade de São Paulo, com estágio doutoral na University of Exeter (Reino Unido) e pós-doutorado em andamento na Faculdade de Medicina da USP. Especialista em Fisioterapia em Terapia Intensiva no Adulto (2022), Respiratória (2024) e Cardiovascular (2026) pelo COFFITO/ASSOBRAFIR. Professora e coordenadora do curso de Fisioterapia da Universidade Federal de Juiz de Fora, campus avançado de Governador Valadares (UFJF-GV), e orientadora do Programa de Pós-Graduação em Ciências da Reabilitação e Desempenho Físico Funcional da UFJF. Lidera o Núcleo de Investigação em Tecnologia, Reabilitação e Exercício da UFJF (NITRE-UFJF) e integra o Grupo de Pesquisa e Aplicação Tecnológica em Reabilitação da USP (PATER-USP).',
@@ -330,12 +330,12 @@ function hint_get_program_schedule() {
 				array(
 					'time'        => '12:30',
 					'title'       => array(
-						'pt' => 'Almoço',
-						'en' => 'Lunch',
+						'pt' => 'Almoço e apresentação dos resumos aceitos',
+						'en' => 'Lunch and presentation of accepted abstracts',
 					),
 					'description' => array(
-						'pt' => 'Com pitch rápido dos trabalhos aceitos diante dos pôsteres.',
-						'en' => 'With quick pitches of the accepted papers in front of the posters.',
+						'pt' => 'Apresentação oral dos trabalhos aprovados, com apoio de pôster impresso.',
+						'en' => 'Oral presentation of the accepted papers, supported by printed posters.',
 					),
 				),
 			),
@@ -398,7 +398,7 @@ function hint_get_program_schedule() {
 				),
 				array(
 					'time'  => '15:30',
-					'end'   => '17:00',
+					'end'   => '17:30',
 					'title' => array(
 						'pt' => 'Mesa redonda: IA aplicada a jogos sérios',
 						'en' => 'Round table: AI applied to serious games',
