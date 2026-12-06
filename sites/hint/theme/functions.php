@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HINT_THEME_VERSION', '1.15.0' );
+define( 'HINT_THEME_VERSION', '1.16.0' );
 define( 'HINT_THEME_DIR', get_stylesheet_directory() );
 define( 'HINT_THEME_URI', get_stylesheet_directory_uri() );
 

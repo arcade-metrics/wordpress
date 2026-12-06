@@ -3,7 +3,7 @@
 - **Status:** rascunho
 - **Agente responsável:** theme-hint
 - **Depende de:** 00 (visão), 01 (arquitetura), 02 (plataforma), 03 (plugins e temas: Polylang)
-- **Atualizado em:** 2026-11-25
+- **Atualizado em:** 2026-12-06
 
 ## Objetivo
 
@@ -70,25 +70,36 @@ Ordem e ids fixos (âncoras estáveis, usadas pelo menu e pelos CTAs):
 
 ### 4. Conteúdo
 
-Fontes: `sites/hint/docs/programa-v1.md` (descrições) e `sites/hint/docs/Hint site (1).docx.md` (brief e minicurrículos).
-Onde divergem, vale o brief (mais recente); ver pontos em aberto.
+Fontes: `sites/hint/docs/programa-v1.md` (descrições) e `sites/hint/docs/Hint site (1).docx.md` (brief e minicurrículos),
+incluindo a seção "Ajustes finais v2 05/12/26" do brief. Onde divergem, vale o brief (mais recente); ver pontos em aberto.
+
+- **Sobre:** os três parágrafos da versão v2 do brief (a Agenda 2030 e os "17 Objetivos de Desenvolvimento Sustentável (ODS)"
+  escritos por extenso; em inglês, "17 Sustainable Development Goals (SDGs)") e, abaixo deles, o bloco **"Evento híbrido"**:
+  modalidade presencial (150 vagas limitadas; palestras, mesas-redondas, vivência prática e apresentação de trabalhos) e
+  modalidade on-line (transmissão das palestras e mesas-redondas, sem vivência nem apresentação de trabalhos), com chamada
+  para `#registration`.
 
 - **Programa (25/02/2027), manhã:** 08:00 credenciamento; 08:30 abertura; 09:00 Vivência I (Jogos CIATec); 10:00 mesa redonda
   "Da ciência à vivência: avaliação, intervenção e inclusão na prática" (10:00 Carlos Bandeira de Mello Monteiro; 10:20
   Eduardo Dati Dias; 10:40 Ruth Caldeira de Mello; 11:00 Isabela Barbieri; 11:20 discussão, moderadora Talita Dias da
-  Silva-Magalhães); 12:00 Vivência II; 12:30 almoço e apresentação dos resumos aceitos.
+  Silva-Magalhães); 12:00 Vivência II; 12:30 almoço e apresentação dos resumos aceitos (apresentação oral com pôster,
+  sem o rótulo "pitch").
 - **Tarde:** 13:30 mesa redonda DUA e inovação educacional (13:30 Eladio Sebastián Heredero; 13:50 Eniceia Mendes; 14:10
   Maraína Fernandes de Aguiar; 14:30 discussão, moderadora Mariana Moraes Lopes); 15:00 intervalo; 15:30 mesa redonda IA
   aplicada a jogos sérios (15:30 José Eduardo Santarem Segundo; 15:50 Fátima de Lourdes dos Santos Nunes Marques; 16:10
-  Helen Dawes e Talita Dias da Silva-Magalhães; 16:30 "Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas", Andrea Németh e Talita Dias da Silva-Magalhães; 16:50 discussão, moderador Íbis Ariana Pena de Moraes); 17:30 encerramento.
+  Helen Dawes e Talita Dias da Silva-Magalhães; 16:30 "Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas", Andrea Németh e Talita Dias da Silva-Magalhães; 16:50 discussão, moderadora Íbis Ariana Pena de Moraes; a mesa
+  vai até 17:30); 17:30 encerramento. A fala de Andrea Németh e o encerramento às 17:30 não constam do brief v2 (que termina
+  às 17:00): confirmados pelo dono do site em 2026-12-06.
 - **14 palestrantes e moderadores, cada um com foto** (`docs/Palestrantes/`, otimizada para web, em `theme/assets/speakers/`)
   e minicurrículo PT/EN: Carlos Bandeira de Mello Monteiro, Eduardo Dati Dias, Ruth Caldeira de Mello, Isabela Barbieri,
   Talita Dias da Silva-Magalhães, Eladio Sebastián Heredero, Eniceia Mendes, Maraína Fernandes de Aguiar, Mariana Moraes
   Lopes, José Eduardo Santarem Segundo, Fátima de Lourdes dos Santos Nunes Marques, Helen Dawes, Íbis Ariana Pena de Moraes.
   Toda foto com `alt` (nome e papel).
-- **Inscrição:** gratuita, **até 18/02/2027, sujeita à disponibilidade de vagas**, pelo widget Even3
-  (`even3-widget-ticket`, script do Even3, evento `international-congress-of-human-centred-inclusive-new-technologies-hint-2027-791040`),
-  com link de apoio para quem não carrega o script. O formulário pergunta por recursos de acessibilidade necessários.
+- **Inscrição:** gratuita nas duas modalidades, **até 18/02/2027**; a presencial tem 150 vagas. O texto não pode sugerir que
+  a gratuidade termina na data: a data é só o fim das inscrições. Botão temático (texto, nos dois idiomas) para a página do
+  evento no Even3 (`international-congress-of-human-centred-inclusive-new-technologies-hint-2027-791040`), no lugar do
+  widget `even3-widget-ticket` do brief: o widget é só em português, não segue os temas escuro e alto contraste e é um
+  script de terceiro. O formulário pergunta por recursos de acessibilidade necessários.
 - **Trabalhos (CFP):** submissão do resumo até **31/01/2027**, aceite até **15/02/2027**, pelo Even3
   (`even3.com.br/organizador/trabalhocientifico/inserirsubmissao/`); modelos de resumo já em `assets/downloads/`.
   Apresentação oral com pôster impresso **A0** (84,1 x 118,9 cm, retrato), no almoço (pitch), com certificado de
@@ -218,8 +229,12 @@ Onde divergem, vale o brief (mais recente); ver pontos em aberto.
   usar o do brief.
 - **Minicurrículo da Isabela Barbieri** é curto e traz "Bolsista de Treinamento Técnico" como linha solta; revisar o texto
   final com ela.
-- **Prazos do CFP** (31/01 e 15/02/2027) e o rótulo "pitch no almoço" precisam de confirmação da organização; o brief
-  fala em "apresentação oral com pôster" no almoço.
+- **Prazos do CFP** (31/01 e 15/02/2027) precisam de confirmação da organização. O rótulo "pitch no almoço" foi retirado:
+  o brief fala em "apresentação oral com pôster" no almoço, e o site segue o brief.
+- **Brief v2 (05/12/2026) e o site:** o título da palestra das 10:00 aparece como "Avaliações não restritivas e de
+  desempenho cognitivo e motor" no brief (provável erro de digitação; o site mantém "não restritivas de desempenho").
+  Instituições organizadoras e apoiadoras: o brief não traz nomes; a seção `partners` fica como está (EACH, CIATec, PATER
+  e FAPESP). O link de submissão do brief continua sendo a área de organizador do Even3, não pública.
 - **Widget Even3 e VLibras** são scripts de terceiros: dependem de disponibilidade externa, podem ter acessibilidade própria
   fora do nosso controle (inclusive contraste em alto contraste) e exigem ajuste de CSP, se houver. Manter o link de apoio.
 - **Peso do site** (vídeo de 1,8 MB mais 13 fotos): manter lazy-loading e dimensões nas imagens.

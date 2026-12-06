@@ -54,8 +54,8 @@ function hint_render_section_registration() {
 					echo esc_html(
 						hint_pick(
 							array(
-								'pt' => 'A participação no HINT 2027 é gratuita.',
-								'en' => 'Attendance at HINT 2027 is free of charge.',
+								'pt' => 'A participação no HINT 2027 é gratuita, na modalidade presencial ou on-line.',
+								'en' => 'Taking part in HINT 2027 is free of charge, whether in person or online.',
 							)
 						)
 					);
@@ -66,8 +66,8 @@ function hint_render_section_registration() {
 					echo esc_html(
 						hint_pick(
 							array(
-								'pt' => 'As inscrições estão abertas até 18/02/2027 e estão sujeitas ao número de vagas.',
-								'en' => 'Registration is open until February 18, 2027, subject to seat availability.',
+								'pt' => 'As inscrições vão até 18 de fevereiro de 2027. A modalidade presencial tem 150 vagas; a on-line dá acesso à transmissão das palestras e mesas-redondas.',
+								'en' => 'Registration closes on 18 February 2027. In-person attendance has 150 places; the online option gives access to the live stream of the talks and round tables.',
 							)
 						)
 					);

@@ -15,9 +15,89 @@
 	margin: 0;
 }
 
+/* ——— Hybrid event (two modes: in person, online) ——— */
+.hint-about__hybrid {
+	margin-top: var(--hint-space-6);
+	padding-top: var(--hint-space-4);
+	border-top: var(--hint-border-width) solid var(--hint-color-border);
+}
+
+/* `.hint-home` prefix (0,2,0): wins over the kit's px heading rules. */
+.hint-home .hint-about__hybrid-title {
+	margin: 0 0 var(--hint-space-1);
+	font-family: var(--hint-font-heading);
+	font-size: var(--hint-text-h3);
+	font-weight: var(--hint-weight-semibold);
+	line-height: 1.2;
+	color: var(--hint-color-text);
+}
+
+.hint-home .hint-about__hybrid-intro {
+	max-width: 760px;
+	margin: 0 0 var(--hint-space-3);
+}
+
+/* List used as a card grid: drop list styling, keep semantics. */
+.hint-about__modes {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--hint-space-3);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.hint-about__mode {
+	margin: 0;
+	padding: var(--hint-space-3);
+	background-color: var(--hint-color-surface);
+	border: var(--hint-border-width) solid var(--hint-color-card-border);
+	border-radius: var(--hint-radius-md);
+	box-shadow: var(--hint-shadow-card);
+}
+
+.hint-home .hint-about__mode-title {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--hint-space-1) var(--hint-space-2);
+	margin: 0 0 var(--hint-space-1);
+	font-family: var(--hint-font-heading);
+	font-size: var(--hint-text-h4);
+	font-weight: var(--hint-weight-semibold);
+	line-height: 1.25;
+	color: var(--hint-color-text);
+}
+
+.hint-about__mode-note {
+	font-family: var(--hint-font-body);
+	font-size: var(--hint-text-small);
+	font-weight: var(--hint-weight-medium);
+	color: var(--hint-color-text-secondary);
+}
+
+.hint-home .hint-about__mode .hint-section__text {
+	margin: 0;
+}
+
+.hint-home .hint-about__hybrid-cta {
+	margin: var(--hint-space-3) 0 0;
+}
+
+.hint-about__hybrid-cta a.hint-button:focus-visible {
+	outline: var(--hint-focus-width) solid var(--hint-color-focus);
+	outline-offset: 3px;
+}
+
 @media (max-width: 1023px) {
 	.hint-about__body {
 		grid-template-columns: minmax(0, 1fr);
 		gap: var(--hint-space-3);
+	}
+}
+
+@media (max-width: 767px) {
+	.hint-about__modes {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
