@@ -3,7 +3,7 @@
  * Section: Scientific Programme (#program).
  *
  * One day (Thursday 25 February 2027, Red Auditorium, EACH-USP) rendered as
- * a timeline per period (morning / afternoon). Round tables nest their talks;
+ * a timeline per period (morning / afternoon). Panel discussions nest their talks;
  * each talk shows a speaker card (photo, name, role, talk title) with the
  * short bio inside <details>. Content sources: sites/hint/docs/programa-v1.md
  * and "Hint site (1).docx.md" ("Na aba: Programação científica"). Photos are
@@ -169,10 +169,10 @@ function hint_get_program_speakers() {
 			'name' => 'Helen Dawes',
 			'bio'  => array(
 				'pt' => array(
-					'Professora de Reabilitação Clínica na Universidade de Exeter, no Reino Unido, é fisioterapeuta e pesquisadora com trajetória acadêmica voltada à reabilitação e à promoção da saúde. Atua como uma das líderes da área de Reabilitação do NIHR Exeter Biomedical Research Centre, desenvolvendo pesquisas que integram inovação tecnológica, prática clínica e necessidades dos pacientes. Sua atuação concentra-se no desenvolvimento, na avaliação e na implementação de soluções inovadoras e personalizadas para a reabilitação de pessoas com condições que afetam o movimento, buscando ampliar a autonomia, a funcionalidade e a qualidade de vida. Possui experiência em colaborações internacionais e no desenvolvimento de tecnologias aplicadas à saúde e à reabilitação.',
+					'Professora de Reabilitação Clínica na Universidade de Surrey, no Reino Unido, é fisioterapeuta e pesquisadora com trajetória acadêmica voltada à reabilitação e à promoção da saúde. Sua atuação concentra-se no desenvolvimento, na avaliação e na implementação de soluções inovadoras e personalizadas para a reabilitação de pessoas com condições que afetam o movimento, buscando ampliar a autonomia, a funcionalidade e a qualidade de vida. Possui experiência em colaborações internacionais e no desenvolvimento de tecnologias aplicadas à saúde e à reabilitação.',
 				),
 				'en' => array(
-					'Professor of Clinical Rehabilitation at the University of Exeter, United Kingdom, she is a physiotherapist and researcher whose academic career is devoted to rehabilitation and health promotion. She is one of the leads of the Rehabilitation theme at the NIHR Exeter Biomedical Research Centre, developing research that brings together technological innovation, clinical practice and patients\' needs. Her work focuses on developing, evaluating and implementing innovative, personalised solutions for the rehabilitation of people with conditions that affect movement, aiming to increase autonomy, function and quality of life. She has extensive experience in international collaborations and in developing technologies applied to health and rehabilitation.',
+					'Professor of Clinical Rehabilitation at the University of Surrey, United Kingdom, she is a physiotherapist and researcher whose academic career is devoted to rehabilitation and health promotion. Her work focuses on developing, evaluating and implementing innovative, personalised solutions for the rehabilitation of people with conditions that affect movement, aiming to increase autonomy, function and quality of life. She has experience in international collaborations and in developing technologies applied to health and rehabilitation.',
 				),
 			),
 		),
@@ -204,10 +204,10 @@ function hint_get_program_speakers() {
 }
 
 /**
- * The timetable: periods, each with its items; round tables nest talks.
+ * The timetable: periods, each with its items; panel discussions nest talks.
  *
  * Item keys: time, end (optional), title, description (optional),
- * talks (optional, round tables). Talk keys: time, title, description
+ * talks (optional, panel discussions). Talk keys: time, title, description
  * (optional), speakers (slugs), role ('speaker' | 'moderator').
  *
  * @return array<int,array<string,mixed>>
@@ -260,8 +260,8 @@ function hint_get_program_schedule() {
 					'time'  => '10:00',
 					'end'   => '12:00',
 					'title' => array(
-						'pt' => 'Mesa redonda: Da ciência à vivência: avaliação, intervenção e inclusão na prática',
-						'en' => 'Round table: From science to lived experience: assessment, intervention and inclusion in practice',
+						'pt' => 'Painel de discussão: Da ciência à vivência: avaliação, intervenção e inclusão na prática',
+						'en' => 'Panel discussion: From science to lived experience: assessment, intervention and inclusion in practice',
 					),
 					'talks' => array(
 						array(
@@ -350,8 +350,8 @@ function hint_get_program_schedule() {
 					'time'  => '13:30',
 					'end'   => '15:00',
 					'title' => array(
-						'pt' => 'Mesa redonda: Desenho Universal para Aprendizagem (DUA) e inovação educacional: construindo caminhos para a participação e a aprendizagem de todos',
-						'en' => 'Round table: Universal Design for Learning (UDL) and educational innovation: building pathways to participation and learning for all',
+						'pt' => 'Painel de discussão: Desenho Universal para Aprendizagem (DUA) e inovação educacional: construindo caminhos para a participação e a aprendizagem de todos',
+						'en' => 'Panel discussion: Universal Design for Learning (UDL) and educational innovation: building pathways to participation and learning for all',
 					),
 					'talks' => array(
 						array(
@@ -400,8 +400,8 @@ function hint_get_program_schedule() {
 					'time'  => '15:30',
 					'end'   => '17:30',
 					'title' => array(
-						'pt' => 'Mesa redonda: IA aplicada a jogos sérios',
-						'en' => 'Round table: AI applied to serious games',
+						'pt' => 'Painel de discussão: IA aplicada a jogos sérios',
+						'en' => 'Panel discussion: AI applied to serious games',
 					),
 					'talks' => array(
 						array(
@@ -535,7 +535,7 @@ function hint_render_program_speaker( $slug, $role ) {
 }
 
 /**
- * One talk inside a round table (time, title, description, speaker cards).
+ * One talk inside a panel discussion (time, title, description, speaker cards).
  *
  * @param array<string,mixed> $talk Talk data.
  */
@@ -564,7 +564,7 @@ function hint_render_program_talk( $talk ) {
 }
 
 /**
- * One timetable item (activity or round table).
+ * One timetable item (activity or panel discussion).
  *
  * @param array<string,mixed> $item Item data.
  */

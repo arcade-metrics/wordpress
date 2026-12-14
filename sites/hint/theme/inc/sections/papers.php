@@ -58,6 +58,90 @@ function hint_render_section_papers() {
 		),
 	);
 
+	// Abstract formatting guidelines (organisers' update of 11/12/2026).
+	$abstract_rules = array(
+		array(
+			'label' => array(
+				'pt' => 'Formato do arquivo',
+				'en' => 'File format',
+			),
+			'text'  => array(
+				'pt' => 'Arquivo em formato Word (.doc ou .docx). Tamanho da página: A4. Margens: normal.',
+				'en' => 'Word file (.doc or .docx). Page size: A4. Margins: normal.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Formatação do texto',
+				'en' => 'Text formatting',
+			),
+			'text'  => array(
+				'pt' => 'Fonte Times New Roman, tamanho 12. Espaçamento entre linhas simples. Alinhamento justificado.',
+				'en' => 'Times New Roman, size 12. Single line spacing. Justified alignment.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Título',
+				'en' => 'Title',
+			),
+			'text'  => array(
+				'pt' => 'Escrito em CAIXA ALTA.',
+				'en' => 'Written in CAPITAL LETTERS.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Autores',
+				'en' => 'Authors',
+			),
+			'text'  => array(
+				'pt' => 'Informe o nome dos autores, a instituição de vínculo (incluindo a sigla do estado) e o e-mail dos autores. Cada trabalho pode ter até 8 autores, incluindo o autor principal.',
+				'en' => 'Give the authors\' names, their affiliation (including the state abbreviation) and their e-mail addresses. Each paper may have up to 8 authors, including the main author.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Estrutura do resumo',
+				'en' => 'Abstract structure',
+			),
+			'text'  => array(
+				'pt' => 'Seções obrigatórias, nesta ordem: INTRODUÇÃO, OBJETIVO, MÉTODO, RESULTADOS e CONCLUSÃO. Os títulos das seções em negrito; o corpo do texto em formatação normal.',
+				'en' => 'Required sections, in this order: INTRODUCTION, OBJECTIVE, METHOD, RESULTS and CONCLUSION. Section headings in bold; body text in regular formatting.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Limite de palavras',
+				'en' => 'Word limit',
+			),
+			'text'  => array(
+				'pt' => 'Máximo de 350 palavras, incluindo título, nomes dos autores e texto do resumo.',
+				'en' => 'Up to 350 words, including the title, the authors\' names and the abstract text.',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Palavras-chave',
+				'en' => 'Keywords',
+			),
+			'text'  => array(
+				'pt' => 'Ao final do resumo, com descritores relacionados ao tema, preferencialmente conforme os Descritores em Ciências da Saúde (DeCS).',
+				'en' => 'At the end of the abstract, using descriptors related to the topic, preferably from the Health Sciences Descriptors (DeCS).',
+			),
+		),
+		array(
+			'label' => array(
+				'pt' => 'Restrições',
+				'en' => 'Restrictions',
+			),
+			'text'  => array(
+				'pt' => 'O resumo completo (título, autores e texto) deve ocupar no máximo uma página A4. Somente texto: não são permitidas tabelas nem figuras.',
+				'en' => 'The complete abstract (title, authors and text) must fit on a single A4 page. Text only: tables and figures are not allowed.',
+			),
+		),
+	);
+
 	$poster_specs = array(
 		array(
 			'label' => array(
@@ -173,21 +257,36 @@ function hint_render_section_papers() {
 					</p>
 					<p class="hint-section__text">
 						<?php
-						/*
-						 * Only what the brief states: submission via Even3, the two
-						 * deadlines and the templates in assets/downloads/. No length
-						 * rule is published until the organisers confirm one.
-						 */
 						echo esc_html(
 							hint_pick(
 								array(
-									'pt' => 'Prepare o resumo em um dos modelos abaixo e submeta pelo Even3.',
-									'en' => 'Prepare your abstract in one of the templates below and submit it through Even3.',
+									'pt' => 'Prepare seu resumo com atenção às orientações abaixo! Assim, você garante que seu trabalho esteja de acordo com o formato solicitado e pronto para ser submetido ao congresso.',
+									'en' => 'Prepare your abstract following the guidelines below, so your work matches the required format and is ready to be submitted to the congress.',
 								)
 							)
 						);
 						?>
 					</p>
+					<h3 class="hint-papers__minor" id="papers-format-title">
+						<?php
+						echo esc_html(
+							hint_pick(
+								array(
+									'pt' => 'Formatação do resumo',
+									'en' => 'Abstract formatting',
+								)
+							)
+						);
+						?>
+					</h3>
+					<ol class="hint-papers__specs" aria-labelledby="papers-format-title">
+						<?php foreach ( $abstract_rules as $rule ) : ?>
+							<li>
+								<strong><?php echo esc_html( hint_pick( $rule['label'] ) ); ?></strong>
+								<span><?php echo esc_html( hint_pick( $rule['text'] ) ); ?></span>
+							</li>
+						<?php endforeach; ?>
+					</ol>
 					<ul class="hint-section__actions hint-section__actions--row hint-papers__buttons">
 						<li>
 							<a class="hint-button hint-button--solid" href="<?php echo esc_url( $submit_url ); ?>" target="_blank" rel="noopener noreferrer">

@@ -59,6 +59,5 @@ return array(
 
 		// Shared section helpers.
 		'Download template (.docx)'  => 'Baixar modelo (.docx)',
-		'Download template (LaTeX)'  => 'Baixar modelo (LaTeX)',
 	),
 );

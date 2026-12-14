@@ -4,8 +4,8 @@
  * live there. Tokens only — no new colors beyond the design system.
  *
  * Layout: one timeline per period (morning / afternoon). Each item is a
- * two-column grid (time | content) with a vertical rule and a marker; round
- * tables nest a second list of talks, each with its speaker card(s).
+ * two-column grid (time | content) with a vertical rule and a marker; panel
+ * discussions nest a second list of talks, each with its speaker card(s).
  * Everything is in rem so data-text="2|3" scales it; cards use border +
  * shadow tokens so high contrast keeps a visible separator.
  */
@@ -133,7 +133,7 @@
 	color: var(--hint-color-text-secondary);
 }
 
-/* ——— Talks inside a round table ——— */
+/* ——— Talks inside a panel discussion ——— */
 .hint-program__talks {
 	margin-top: var(--hint-space-3);
 }

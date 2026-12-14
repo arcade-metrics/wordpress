@@ -34,6 +34,7 @@ function hint_render_section_heading( $eyebrow, $title, $id ) {
 
 /**
  * Abstract templates offered for download (files in assets/downloads/).
+ * Word only: the formatting guidelines (papers.php) require a .doc/.docx file.
  *
  * @return array<int,array{file:string,label:string}>
  */
@@ -42,10 +43,6 @@ function hint_get_abstract_templates() {
 		array(
 			'file'  => 'hint-2027-abstract-template.docx',
 			'label' => __( 'Download template (.docx)', 'hint' ),
-		),
-		array(
-			'file'  => 'hint-2027-abstract-template.tex',
-			'label' => __( 'Download template (LaTeX)', 'hint' ),
 		),
 	);
 }
