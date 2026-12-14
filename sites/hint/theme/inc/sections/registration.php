@@ -66,8 +66,8 @@ function hint_render_section_registration() {
 					echo esc_html(
 						hint_pick(
 							array(
-								'pt' => 'As inscrições vão até 18 de fevereiro de 2027. A modalidade presencial tem 150 vagas; a on-line dá acesso à transmissão das palestras e mesas-redondas.',
-								'en' => 'Registration closes on 18 February 2027. In-person attendance has 150 places; the online option gives access to the live stream of the talks and round tables.',
+								'pt' => 'As inscrições vão até 18 de fevereiro de 2027. A modalidade presencial tem 150 vagas; a on-line dá acesso à transmissão das palestras e dos painéis de discussão.',
+								'en' => 'Registration closes on 18 February 2027. In-person attendance has 150 places; the online option gives access to the live stream of the talks and panel discussions.',
 							)
 						)
 					);

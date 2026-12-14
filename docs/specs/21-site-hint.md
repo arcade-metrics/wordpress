@@ -71,21 +71,25 @@ Ordem e ids fixos (âncoras estáveis, usadas pelo menu e pelos CTAs):
 ### 4. Conteúdo
 
 Fontes: `sites/hint/docs/programa-v1.md` (descrições) e `sites/hint/docs/Hint site (1).docx.md` (brief e minicurrículos),
-incluindo a seção "Ajustes finais v2 05/12/26" do brief. Onde divergem, vale o brief (mais recente); ver pontos em aberto.
+incluindo a seção "Ajustes finais v2 05/12/26" do brief, e as "Atualizações do site 11/12/2026" da organização (bio de
+Helen Dawes, certificado nas duas modalidades, "painel de discussão", formatação do resumo, novo modelo .docx). Onde
+divergem, vale a fonte mais recente; ver pontos em aberto.
 
 - **Sobre:** os três parágrafos da versão v2 do brief (a Agenda 2030 e os "17 Objetivos de Desenvolvimento Sustentável (ODS)"
-  escritos por extenso; em inglês, "17 Sustainable Development Goals (SDGs)") e, abaixo deles, o bloco **"Evento híbrido"**:
-  modalidade presencial (150 vagas limitadas; palestras, mesas-redondas, vivência prática e apresentação de trabalhos) e
-  modalidade on-line (transmissão das palestras e mesas-redondas, sem vivência nem apresentação de trabalhos), com chamada
-  para `#registration`.
+  escritos por extenso; em inglês, "17 Sustainable Development Goals (SDGs)") e, abaixo deles, o bloco **"Evento híbrido"**
+  ("duas modalidades de participação, ambas com emissão de certificado"): modalidade presencial (150 vagas limitadas;
+  palestras, painéis de discussão, vivência prática e apresentação de trabalhos) e modalidade on-line (transmissão das
+  palestras e dos painéis de discussão, sem vivência nem apresentação de trabalhos), com chamada para `#registration`.
+- **Termo das mesas:** "Painel de discussão" em PT e "Panel discussion" em EN (antes "Mesa redonda"/"Round table"), em
+  Sobre, Programa e Inscrições.
 
-- **Programa (25/02/2027), manhã:** 08:00 credenciamento; 08:30 abertura; 09:00 Vivência I (Jogos CIATec); 10:00 mesa redonda
+- **Programa (25/02/2027), manhã:** 08:00 credenciamento; 08:30 abertura; 09:00 Vivência I (Jogos CIATec); 10:00 painel de discussão
   "Da ciência à vivência: avaliação, intervenção e inclusão na prática" (10:00 Carlos Bandeira de Mello Monteiro; 10:20
   Eduardo Dati Dias; 10:40 Ruth Caldeira de Mello; 11:00 Isabela Barbieri; 11:20 discussão, moderadora Talita Dias da
   Silva-Magalhães); 12:00 Vivência II; 12:30 almoço e apresentação dos resumos aceitos (apresentação oral com pôster,
   sem o rótulo "pitch").
-- **Tarde:** 13:30 mesa redonda DUA e inovação educacional (13:30 Eladio Sebastián Heredero; 13:50 Eniceia Mendes; 14:10
-  Maraína Fernandes de Aguiar; 14:30 discussão, moderadora Mariana Moraes Lopes); 15:00 intervalo; 15:30 mesa redonda IA
+- **Tarde:** 13:30 painel de discussão DUA e inovação educacional (13:30 Eladio Sebastián Heredero; 13:50 Eniceia Mendes; 14:10
+  Maraína Fernandes de Aguiar; 14:30 discussão, moderadora Mariana Moraes Lopes); 15:00 intervalo; 15:30 painel de discussão IA
   aplicada a jogos sérios (15:30 José Eduardo Santarem Segundo; 15:50 Fátima de Lourdes dos Santos Nunes Marques; 16:10
   Helen Dawes e Talita Dias da Silva-Magalhães; 16:30 "Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas", Andrea Németh e Talita Dias da Silva-Magalhães; 16:50 discussão, moderadora Íbis Ariana Pena de Moraes; a mesa
   vai até 17:30); 17:30 encerramento. A fala de Andrea Németh e o encerramento às 17:30 não constam do brief v2 (que termina
@@ -101,7 +105,11 @@ incluindo a seção "Ajustes finais v2 05/12/26" do brief. Onde divergem, vale o
   widget `even3-widget-ticket` do brief: o widget é só em português, não segue os temas escuro e alto contraste e é um
   script de terceiro. O formulário pergunta por recursos de acessibilidade necessários.
 - **Trabalhos (CFP):** submissão do resumo até **31/01/2027**, aceite até **15/02/2027**, pelo Even3
-  (`even3.com.br/organizador/trabalhocientifico/inserirsubmissao/`); modelos de resumo já em `assets/downloads/`.
+  (`even3.com.br/organizador/trabalhocientifico/inserirsubmissao/`); modelo de resumo só em Word
+  (`assets/downloads/hint-2027-abstract-template.docx`, sem LaTeX). Logo abaixo da chamada, visível, a lista
+  "Formatação do resumo" com as 8 orientações da organização (Word A4, Times New Roman 12, título em caixa alta, até 8
+  autores, seções INTRODUÇÃO/OBJETIVO/MÉTODO/RESULTADOS/CONCLUSÃO, até 350 palavras, palavras-chave DeCS, uma página A4
+  só com texto).
   Apresentação oral com pôster impresso **A0** (84,1 x 118,9 cm, retrato), no almoço (pitch), com certificado de
   apresentação oral; conteúdo, legibilidade e preparação do arquivo conforme o brief; link do modelo de banner no Canva.
 - **Logos:** EACH-USP, CIATec, PATER-USP e FAPESP, em SVG embutido no HTML (`assets/brand/partners/<slug>.svg`), com nome

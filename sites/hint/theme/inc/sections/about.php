@@ -51,8 +51,8 @@ function hint_render_section_about() {
 				'en' => '150 places, limited',
 			),
 			'text'  => array(
-				'pt' => 'Participe presencialmente das palestras, mesas-redondas e de uma vivência prática com jogos virtuais e tecnologias interativas. Os participantes presenciais também poderão apresentar seus trabalhos científicos.',
-				'en' => 'Attend the talks and round tables in person and join a hands-on session with virtual games and interactive technologies. In-person participants can also present their scientific papers.',
+				'pt' => 'Participe presencialmente das palestras, dos painéis de discussão e de uma vivência prática com jogos virtuais e tecnologias interativas. Os participantes presenciais também poderão apresentar seus trabalhos científicos.',
+				'en' => 'Attend the talks and panel discussions in person and join a hands-on session with virtual games and interactive technologies. In-person participants can also present their scientific papers.',
 			),
 		),
 		array(
@@ -65,8 +65,8 @@ function hint_render_section_about() {
 				'en' => 'Live stream',
 			),
 			'text'  => array(
-				'pt' => 'Acompanhe remotamente a transmissão das palestras e mesas-redondas do evento, com acesso ao conteúdo científico sem participação na vivência prática. Esta modalidade não contempla a apresentação presencial de trabalhos.',
-				'en' => 'Follow the live stream of the talks and round tables remotely, with access to the scientific content but without the hands-on session. This option does not include in-person paper presentation.',
+				'pt' => 'Acompanhe remotamente a transmissão das palestras e dos painéis de discussão do evento, com acesso ao conteúdo científico sem participação na vivência prática. Esta modalidade não contempla a apresentação presencial de trabalhos.',
+				'en' => 'Follow the live stream of the talks and panel discussions remotely, with access to the scientific content but without the hands-on session. This option does not include in-person paper presentation.',
 			),
 		),
 	);
@@ -117,8 +117,8 @@ function hint_render_section_about() {
 					echo esc_html(
 						hint_pick(
 							array(
-								'pt' => 'O HINT 2027 oferece duas modalidades de participação, permitindo que você escolha a experiência que melhor atende às suas necessidades:',
-								'en' => 'HINT 2027 offers two ways to take part, so you can choose the experience that best suits your needs:',
+								'pt' => 'O HINT 2027 oferece duas modalidades de participação, ambas com emissão de certificado, permitindo que você escolha a experiência que melhor atende às suas necessidades:',
+								'en' => 'HINT 2027 offers two ways to take part, both with a certificate of attendance, so you can choose the experience that best suits your needs:',
 							)
 						)
 					);
