@@ -62,7 +62,7 @@ Ordem e ids fixos (âncoras estáveis, usadas pelo menu e pelos CTAs):
 | 4 | `papers` | Chamada de trabalhos, prazos e orientações de pôster |
 | 5 | `venue` | Como chegar e onde ficar: endereço e mapa, formas de chegada, hospedagem, Conheça São Paulo |
 | 6 | `accessibility` | Acessibilidade e inclusão no evento |
-| 7 | `partners` | Organização e apoio (logos EACH, CIATec, PATER, FAPESP); fora do menu |
+| 7 | `partners` | Organização e apoio: comissão organizadora (cargos e comitê) e logos EACH, CIATec, PATER, FAPESP; fora do menu |
 
 - A página "coming soon" (`inc/coming-soon.php`, rota `/coming-soon/`, classe `hint-coming-soon`) é **removida**, junto com
   seus usos em `functions.php`. Os CTAs do hero e do header levam a `#registration` (inscrição) e `#papers` (trabalhos).
@@ -91,7 +91,7 @@ divergem, vale a fonte mais recente; ver pontos em aberto.
 - **Tarde:** 13:30 painel de discussão DUA e inovação educacional (13:30 Eladio Sebastián Heredero; 13:50 Eniceia Mendes; 14:10
   Maraína Fernandes de Aguiar; 14:30 discussão, moderadora Mariana Moraes Lopes); 15:00 intervalo; 15:30 painel de discussão IA
   aplicada a jogos sérios (15:30 José Eduardo Santarem Segundo; 15:50 Fátima de Lourdes dos Santos Nunes Marques; 16:10
-  Helen Dawes e Talita Dias da Silva-Magalhães; 16:30 "Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas", Andrea Németh e Talita Dias da Silva-Magalhães; 16:50 discussão, moderadora Íbis Ariana Pena de Moraes; a mesa
+  Helen Dawes e Talita Dias da Silva-Magalhães; 16:30 "Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas", Andrea Németh (Talita retirada a pedido de Carlos, 16/12/2026); 16:50 discussão, moderadora Íbis Ariana Pena de Moraes; a mesa
   vai até 17:30); 17:30 encerramento. A fala de Andrea Németh e o encerramento às 17:30 não constam do brief v2 (que termina
   às 17:00): confirmados pelo dono do site em 2026-12-06.
 - **14 palestrantes e moderadores, cada um com foto** (`docs/Palestrantes/`, otimizada para web, em `theme/assets/speakers/`)
@@ -112,6 +112,11 @@ divergem, vale a fonte mais recente; ver pontos em aberto.
   só com texto).
   Apresentação oral com pôster impresso **A0** (84,1 x 118,9 cm, retrato), no almoço (pitch), com certificado de
   apresentação oral; conteúdo, legibilidade e preparação do arquivo conforme o brief; link do modelo de banner no Canva.
+- **Comissão organizadora** (pedido de Carlos, 16/12/2026), no início da seção `partners`, antes dos logos: cartões com
+  Presidente Carlos Bandeira de Mello Monteiro, Vice-presidente Fernando Henrique Magalhães e Coordenador científico
+  Marcelo Massa; abaixo, "Comitê organizador" em ordem alfabética pelo primeiro nome: André Valdestilhas, Bruno Vinicius
+  de Freitas Silva, Eduardo Dati Dias, Luana Antunes de Almeida, Mariana Moraes Lopes, Raquel Fernandes Batista, Renata
+  Cristina de Almeida Scorci e Silva, Sandy Mikie Hondo, Tatiana Oliveira Botosso. Só texto, sem fotos nem links.
 - **Logos:** EACH-USP, CIATec, PATER-USP e FAPESP, em SVG embutido no HTML (`assets/brand/partners/<slug>.svg`), com nome
   acessível. As partes monocromáticas usam `currentColor`: pretas no tema claro (FAPESP mantém o azul `#324B89`) e
   brancas no escuro e no alto contraste; as partes coloridas não mudam.
