@@ -24,6 +24,92 @@
 	color: var(--hint-color-text-secondary);
 }
 
+/* ——— Organising committee (above the logos) ——— */
+.hint-organisers {
+	margin: 0 0 var(--hint-space-5);
+	padding-bottom: var(--hint-space-5);
+	border-bottom: var(--hint-border-width) solid var(--hint-color-border);
+}
+
+.hint-organisers__roles {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--hint-space-3);
+	margin: 0 0 var(--hint-space-4);
+}
+
+.hint-organisers__role {
+	margin: 0;
+	padding: var(--hint-space-3);
+	background-color: var(--hint-color-surface);
+	border: var(--hint-border-width) solid var(--hint-color-card-border);
+	border-top: calc(var(--hint-border-width) * 4) solid var(--hint-color-accent);
+	border-radius: var(--hint-radius-md);
+	box-shadow: var(--hint-shadow-card);
+}
+
+.hint-organisers__role dt {
+	margin: 0 0 0.25rem;
+	font-family: var(--hint-font-body);
+	font-size: var(--hint-text-small);
+	font-weight: var(--hint-weight-semibold);
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--hint-color-text-secondary);
+}
+
+.hint-organisers__role dd {
+	margin: 0;
+	font-family: var(--hint-font-heading);
+	font-size: 1.25rem;
+	font-weight: var(--hint-weight-bold);
+	line-height: 1.3;
+	color: var(--hint-color-text);
+}
+
+/* `.hint-home` prefix outweighs the kit's h3 px size; see base.css. */
+.hint-home .hint-organisers__subtitle {
+	margin: 0 0 var(--hint-space-2);
+	font-family: var(--hint-font-heading);
+	font-size: var(--hint-text-body);
+	font-weight: var(--hint-weight-semibold);
+	line-height: 1.3;
+	color: var(--hint-color-text);
+}
+
+.hint-organisers__members {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--hint-space-1) var(--hint-space-3);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.hint-organisers__members li {
+	margin: 0;
+	padding-block: var(--hint-space-1);
+	border-bottom: var(--hint-border-width) solid var(--hint-color-border);
+	font-family: var(--hint-font-body);
+	font-size: var(--hint-text-body);
+	line-height: 1.4;
+	color: var(--hint-color-text-secondary);
+}
+
+@media (max-width: 899px) {
+	.hint-organisers__roles,
+	.hint-organisers__members {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 599px) {
+	.hint-organisers__roles,
+	.hint-organisers__members {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 .hint-partners__logos {
 	--hint-logo-ink: #000000;
 	--hint-logo-fapesp: #324b89;

@@ -437,7 +437,7 @@ function hint_get_program_schedule() {
 								'pt' => 'Do genoma ao smartphone: biomarcadores digitais em doenças neurogenéticas',
 								'en' => 'From the genome to the smartphone: digital biomarkers in neurogenetic disorders',
 							),
-							'speakers' => array( 'andrea-nemeth', 'talita-dias-da-silva-magalhaes' ),
+							'speakers' => array( 'andrea-nemeth' ),
 							'role'     => 'speaker',
 						),
 						array(

@@ -68,6 +68,94 @@ function hint_get_partners() {
 }
 
 /**
+ * Organising committee: leadership roles and members (Carlos's request of
+ * 16/12/2026). Members in alphabetical order by first name.
+ *
+ * @return array{roles:array<int,array{role:string,name:string}>,members:array<int,string>}
+ */
+function hint_get_organisers() {
+	return array(
+		'roles'   => array(
+			array(
+				'role' => hint_pick(
+					array(
+						'pt' => 'Presidente',
+						'en' => 'President',
+					)
+				),
+				'name' => 'Carlos Bandeira de Mello Monteiro',
+			),
+			array(
+				'role' => hint_pick(
+					array(
+						'pt' => 'Vice-presidente',
+						'en' => 'Vice-President',
+					)
+				),
+				'name' => 'Fernando Henrique Magalhães',
+			),
+			array(
+				'role' => hint_pick(
+					array(
+						'pt' => 'Coordenador científico',
+						'en' => 'Scientific Coordinator',
+					)
+				),
+				'name' => 'Marcelo Massa',
+			),
+		),
+		'members' => array(
+			'André Valdestilhas',
+			'Bruno Vinicius de Freitas Silva',
+			'Eduardo Dati Dias',
+			'Luana Antunes de Almeida',
+			'Mariana Moraes Lopes',
+			'Raquel Fernandes Batista',
+			'Renata Cristina de Almeida Scorci e Silva',
+			'Sandy Mikie Hondo',
+			'Tatiana Oliveira Botosso',
+		),
+	);
+}
+
+/**
+ * Output the organising committee block (above the logos): role cards,
+ * then the committee members.
+ */
+function hint_render_organisers() {
+	$organisers = hint_get_organisers();
+	?>
+	<div class="hint-organisers">
+		<dl class="hint-organisers__roles">
+			<?php foreach ( $organisers['roles'] as $item ) : ?>
+				<div class="hint-organisers__role">
+					<dt><?php echo esc_html( $item['role'] ); ?></dt>
+					<dd><?php echo esc_html( $item['name'] ); ?></dd>
+				</div>
+			<?php endforeach; ?>
+		</dl>
+		<h3 class="hint-organisers__subtitle" id="organisers-committee-title">
+			<?php
+			echo esc_html(
+				hint_pick(
+					array(
+						'pt' => 'Comitê organizador',
+						'en' => 'Organising committee',
+					)
+				)
+			);
+			?>
+		</h3>
+		<ul class="hint-organisers__members" aria-labelledby="organisers-committee-title">
+			<?php foreach ( $organisers['members'] as $name ) : ?>
+				<li><?php echo esc_html( $name ); ?></li>
+			<?php endforeach; ?>
+		</ul>
+	</div>
+	<?php
+}
+
+/**
  * Output a partner logo as inline SVG.
  *
  * Inline (not <img>) so the monochrome parts, drawn with currentColor in the
@@ -112,6 +200,7 @@ function hint_render_section_partners() {
 				);
 				?>
 			</h2>
+			<?php hint_render_organisers(); ?>
 			<ul class="hint-partners__logos">
 				<?php foreach ( hint_get_partners() as $partner ) : ?>
 					<li class="hint-partners__item hint-partners__item--<?php echo esc_attr( $partner['slug'] ); ?>">
